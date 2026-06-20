@@ -1,0 +1,151 @@
+:root {
+  /* 學院主色調 */
+  --eoshi-navy: #1b2d4e;
+  --eoshi-navy-light: #2c3e5f;
+  --eoshi-navy-lighter: #3c5278;
+  --eoshi-gold: #c9a84c;
+  --eoshi-gold-light: #d9bd6e;
+  --eoshi-cream: #f5f0e8;
+  --eoshi-cream-dark: #e8e0d2;
+  --eoshi-ink: #2c2c2a;
+  --eoshi-gray: #5f5e5a;
+
+  /* 字體 */
+  --font-serif-jp: 'Noto Serif JP', 'Yu Mincho', serif;
+  --font-sans-jp: 'Noto Sans JP', sans-serif;
+
+  /* 邊框 */
+  --border-thin: 0.5px solid rgba(27, 45, 78, 0.2);
+  --border-gold: 1px solid var(--eoshi-gold);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: var(--font-sans-jp);
+  color: var(--eoshi-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ───── 公開站台樣式 ───── */
+.public-body {
+  background: var(--eoshi-cream);
+}
+
+/* ───── 內聯網樣式 ───── */
+.intranet-body {
+  background: var(--eoshi-cream);
+}
+
+/* 銘牌式區塊標題 */
+.section-header {
+  background: var(--eoshi-navy);
+  color: var(--eoshi-gold);
+  padding: 6px 12px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* 方角卡片（老派校務系統質感） */
+.intranet-card {
+  background: #fff;
+  border: var(--border-thin);
+  border-radius: 0;
+}
+
+/* 公告列表項 */
+.notice-item {
+  display: grid;
+  grid-template-columns: 70px 56px 1fr;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 0.5px dashed rgba(27, 45, 78, 0.2);
+  align-items: center;
+  font-size: 13px;
+}
+
+.notice-item:last-child {
+  border-bottom: none;
+}
+
+/* 分類標籤 */
+.category-tag {
+  font-size: 9px;
+  padding: 1px 4px;
+  text-align: center;
+  letter-spacing: 0.5px;
+  border: 0.5px solid currentColor;
+}
+
+.cat-urgent { color: #a32d2d; }
+.cat-academic { color: #854f0b; }
+.cat-club { color: #0f6e56; }
+.cat-general { color: #0c447c; }
+
+/* 按鈕 */
+.btn-gold {
+  background: var(--eoshi-gold);
+  color: var(--eoshi-navy);
+  border: none;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+}
+
+.btn-gold:hover {
+  background: var(--eoshi-gold-light);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--eoshi-navy);
+  border: 1px solid var(--eoshi-navy);
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background: var(--eoshi-navy);
+  color: var(--eoshi-cream);
+}
+
+/* 表單 */
+.form-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid rgba(27, 45, 78, 0.3);
+  background: #fff;
+  font-size: 14px;
+  color: var(--eoshi-ink);
+  border-radius: 0;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--eoshi-gold);
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  color: var(--eoshi-navy);
+  margin-bottom: 6px;
+  letter-spacing: 0.5px;
+}

@@ -1,0 +1,123 @@
+{
+  "common": {
+    "schoolName": "繪俄史藝術高等學院",
+    "schoolNameShort": "繪俄史藝術高等學院",
+    "intranetSystem": "校內聯網系統",
+    "login": "登入",
+    "register": "註冊入學",
+    "logout": "登出",
+    "language": "語言",
+    "loading": "載入中…",
+    "submit": "送出",
+    "cancel": "取消",
+    "upload": "上傳",
+    "viewAll": "全部",
+    "back": "返回"
+  },
+  "nav": {
+    "home": "首頁",
+    "admissions": "招生介紹",
+    "events": "校園活動",
+    "about": "關於學院",
+    "schedule": "課表",
+    "notices": "公告欄",
+    "albums": "班級相簿",
+    "clubs": "社團",
+    "documents": "校內文件",
+    "library": "圖書館",
+    "settings": "個人設定"
+  },
+  "public": {
+    "heroTitle": "傳承百年的藝術殿堂",
+    "heroSubtitle": "繪俄史藝術高等學院",
+    "heroDescription": "在這裡，傳統與創新交會。我們培育能以雙手與心靈創造美的藝術家。",
+    "exploreAdmissions": "了解招生資訊",
+    "ourPhilosophy": "辦學理念",
+    "philosophyText": "本學院創立於明治時期，秉持「以技載道、以藝養心」的精神，至今已逾百年。",
+    "departments": "科系介紹",
+    "japanesePainting": "日本畫科",
+    "westernPainting": "洋畫科",
+    "sculpture": "雕刻科",
+    "crafts": "工藝科"
+  },
+  "login": {
+    "title": "校內聯網登入",
+    "subtitle": "請使用學校配發的帳號登入",
+    "username": "帳號",
+    "usernamePlaceholder": "請輸入學號或教職員編號",
+    "password": "密碼",
+    "passwordPlaceholder": "請輸入密碼",
+    "loginButton": "登入系統",
+    "forgotPassword": "忘記密碼？請洽教務處",
+    "emailNote": "您的系統信箱為 {username}@psmas.edu",
+    "errorInvalid": "帳號或密碼錯誤",
+    "errorGeneric": "登入失敗，請稍後再試"
+  },
+  "register": {
+    "title": "入學登記",
+    "subtitle": "建立你的學院帳號",
+    "username": "帳號",
+    "usernamePlaceholder": "取一個帳號名稱（3-20 字）",
+    "displayName": "顯示名稱",
+    "displayNamePlaceholder": "例如：山田 結衣",
+    "password": "密碼",
+    "passwordPlaceholder": "設定密碼（至少 6 字）",
+    "registerButton": "註冊入學",
+    "hasAccount": "已經有帳號？",
+    "errorGeneric": "註冊失敗，帳號可能已被使用"
+  },
+  "portal": {
+    "todayNotices": "本日のおしらせ",
+    "greeting": "{name} 同學您好",
+    "unreadNotices": "未讀公告",
+    "weeklyClasses": "本週課程",
+    "albumsToView": "相簿待看",
+    "noticeBoard": "公告欄",
+    "todaySchedule": "本日課程",
+    "latestAlbums": "最新相簿",
+    "noticeCount": "今天有 {count} 則新公告。"
+  },
+  "notices": {
+    "title": "公告欄",
+    "category": "分類",
+    "date": "日期",
+    "all": "全部",
+    "urgent": "緊急",
+    "academic": "學務",
+    "club": "社團",
+    "general": "一般",
+    "noNotices": "目前沒有公告"
+  },
+  "albums": {
+    "title": "班級相簿",
+    "myClass": "我的班級",
+    "myClubs": "我的社團",
+    "createAlbum": "建立相簿",
+    "uploadPhotos": "上傳照片",
+    "albumName": "相簿名稱",
+    "photoCount": "{count} 張照片",
+    "uploadedBy": "上傳者",
+    "uploadInstantNote": "上傳後立即顯示，無需審核",
+    "deleteAlbum": "刪除相簿",
+    "noAlbums": "尚無相簿，點擊上方按鈕建立"
+  },
+  "clubs": {
+    "title": "社團",
+    "members": "成員",
+    "joinClub": "加入社團",
+    "leaveClub": "退出社團",
+    "memberCount": "{count} 位成員"
+  },
+  "settings": {
+    "title": "個人設定",
+    "displayName": "顯示名稱",
+    "changePassword": "變更密碼",
+    "language": "介面語言",
+    "save": "儲存變更"
+  },
+  "footer": {
+    "copyright": "繪俄史藝術高等學院",
+    "systemVersion": "校內聯網系統 v1.0",
+    "poweredBy": "Aifal Studio - Kenneth L."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "common": {
+    "schoolName": "Paint Starve Multi Art School",
+    "schoolNameShort": "PSMAS",
+    "intranetSystem": "Intranet System",
+    "login": "Log in",
+    "register": "Enroll",
+    "logout": "Log out",
+    "language": "Language",
+    "loading": "Loading…",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "upload": "Upload",
+    "viewAll": "View all",
+    "back": "Back"
+  },
+  "nav": {
+    "home": "Home",
+    "admissions": "Admissions",
+    "events": "Events",
+    "about": "About",
+    "schedule": "Schedule",
+    "notices": "Notices",
+    "albums": "Class Albums",
+    "clubs": "Clubs",
+    "documents": "Documents",
+    "library": "Library",
+    "settings": "Settings"
+  },
+  "public": {
+    "heroTitle": "A Century of Artistic Tradition",
+    "heroSubtitle": "Paint Starve Multi Art School",
+    "heroDescription": "Where tradition meets innovation. We cultivate artists who create beauty with both hand and heart.",
+    "exploreAdmissions": "Explore Admissions",
+    "ourPhilosophy": "Our Philosophy",
+    "philosophyText": "Founded in the Meiji era, the Academy upholds the spirit of conveying the Way through craft and nurturing the heart through art, for over a century.",
+    "departments": "Departments",
+    "japanesePainting": "Japanese Painting",
+    "westernPainting": "Western Painting",
+    "sculpture": "Sculpture",
+    "crafts": "Crafts"
+  },
+  "login": {
+    "title": "Intranet Login",
+    "subtitle": "Please log in with your school-issued account",
+    "username": "Username",
+    "usernamePlaceholder": "Enter student or staff ID",
+    "password": "Password",
+    "passwordPlaceholder": "Enter password",
+    "loginButton": "Log in",
+    "forgotPassword": "Forgot password? Contact the Academic Office",
+    "emailNote": "Your system email is {username}@psmas.edu",
+    "errorInvalid": "Invalid username or password",
+    "errorGeneric": "Login failed, please try again later"
+  },
+  "register": {
+    "title": "Enrollment",
+    "subtitle": "Create your academy account",
+    "username": "Username",
+    "usernamePlaceholder": "Choose a username (3-20 chars)",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "e.g. Yui Yamada",
+    "password": "Password",
+    "passwordPlaceholder": "Set a password (min 6 chars)",
+    "registerButton": "Enroll",
+    "hasAccount": "Already have an account?",
+    "errorGeneric": "Registration failed, username may be taken"
+  },
+  "portal": {
+    "todayNotices": "Today's Notices",
+    "greeting": "Hello, {name}",
+    "unreadNotices": "Unread notices",
+    "weeklyClasses": "Weekly classes",
+    "albumsToView": "Albums to view",
+    "noticeBoard": "Notice Board",
+    "todaySchedule": "Today's Schedule",
+    "latestAlbums": "Latest Albums",
+    "noticeCount": "You have {count} new notices today."
+  },
+  "notices": {
+    "title": "Notice Board",
+    "category": "Category",
+    "date": "Date",
+    "all": "All",
+    "urgent": "Urgent",
+    "academic": "Academic",
+    "club": "Club",
+    "general": "General",
+    "noNotices": "No notices yet"
+  },
+  "albums": {
+    "title": "Class Albums",
+    "myClass": "My Class",
+    "myClubs": "My Clubs",
+    "createAlbum": "Create Album",
+    "uploadPhotos": "Upload Photos",
+    "albumName": "Album name",
+    "photoCount": "{count} photos",
+    "uploadedBy": "Uploaded by",
+    "uploadInstantNote": "Photos appear instantly, no review required",
+    "deleteAlbum": "Delete album",
+    "noAlbums": "No albums yet. Click above to create one."
+  },
+  "clubs": {
+    "title": "Clubs",
+    "members": "Members",
+    "joinClub": "Join",
+    "leaveClub": "Leave",
+    "memberCount": "{count} members"
+  },
+  "settings": {
+    "title": "Settings",
+    "displayName": "Display name",
+    "changePassword": "Change password",
+    "language": "Interface language",
+    "save": "Save changes"
+  },
+  "footer": {
+    "copyright": "Paint Starve Multi Art School",
+    "systemVersion": "Intranet System v1.0",
+    "poweredBy": "Aifal Studio - Kenneth L."
+  }
+}
